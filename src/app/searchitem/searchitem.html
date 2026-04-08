@@ -1,0 +1,17 @@
+<p>searchitem works!</p>
+
+<div class="search-container">
+  <h2>მომხმარებლების ძებნა</h2>
+  
+  <input 
+    type="text" 
+    placeholder="ჩაწერეთ სახელი..." 
+    (keyup)="findtxt($event)"
+  >
+
+  <ul>
+    <li *ngFor="let user of usernames$ | async">
+      {{ user }}
+    </li>
+  </ul>
+</div>
